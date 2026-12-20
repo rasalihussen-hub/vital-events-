@@ -1,3 +1,3 @@
 # vital-events-
-vital events  reiteration system 
+vital events  registration system 
 that registering and gives certificate for birth, death, devours and mirage 
